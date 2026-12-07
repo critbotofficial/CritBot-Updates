@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "application": "CritBot X Prime",
+  "edition": "premium",
+  "channel": "testing",
+  "version": "3.2.2",
+  "mandatory": false,
+  "filename": "CritBotXPrime.exe",
+  "size": 38229058,
+  "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/test-v3.2.2/CritBotXPrime.exe",
+  "sha256": "07f2577e38b3b76ab4a6b868d78b21cb3f702c5a34d41d0711be7bc7a30b25cb",
+  "runtime_compatibility": "cp313-win_amd64",
+  "required_modules": [],
+  "published": "2026-12-07",
+  "changelog": [
+    "Testing the new secure automatic update system",
+    "Improved application stability"
+  ]
+}
