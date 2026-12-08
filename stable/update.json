@@ -4,7 +4,7 @@
   "edition": "premium",
   "channel": "stable",
   "version": "3.2.5",
-  "mandatory": false,
+  "mandatory": true,
   "filename": "CritBotXPrime.exe",
   "size": 38230926,
   "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/v3.2.5/CritBotXPrime.exe",
