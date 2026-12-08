@@ -3,12 +3,12 @@
   "application": "CritBot X Prime",
   "edition": "premium",
   "channel": "stable",
-  "version": "3.2.4",
+  "version": "3.2.5",
   "mandatory": false,
   "filename": "CritBotXPrime.exe",
-  "size": 38232146,
-  "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/v3.2.4/CritBotXPrime.exe",
-  "sha256": "fedd0ad67665812588114d3146fa48e64280b0394086297f4825f079f2e1e7ba",
+  "size": 38230926,
+  "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/v3.2.5/CritBotXPrime.exe",
+  "sha256": "300f255beb38d4be77748372f95afd89e4c3f29517368dedc48c5ef2e00c5d08",
   "runtime_compatibility": "cp313-win_amd64",
   "required_modules": [
     "cryptography",
@@ -16,11 +16,8 @@
     "pyautogui",
     "requests"
   ],
-  "published": "2026-12-07",
+  "published": "2026-12-08",
   "changelog": [
-    "First official version with secure automatic updates",
-    "Updates download and install automatically with progress, speed and time left",
-    "Your settings, license and automatic login are preserved during updates",
-    "Improved stability"
+    "test version"
   ]
 }
