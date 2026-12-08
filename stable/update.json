@@ -3,12 +3,12 @@
   "application": "CritBot X Prime",
   "edition": "premium",
   "channel": "stable",
-  "version": "3.2.7",
+  "version": "3.2.8",
   "mandatory": true,
   "filename": "CritBotXPrime.exe",
-  "size": 38231606,
-  "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/v3.2.7/CritBotXPrime.exe",
-  "sha256": "775339925ac14a1a7679b3a37a33eae0d9414735c94a9345035d43d78c31fbc3",
+  "size": 38231270,
+  "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/v3.2.8/CritBotXPrime.exe",
+  "sha256": "88c9997646a7c02876d6a30c27f259661434bf7b322fe63629698ff64902418b",
   "runtime_compatibility": "cp313-win_amd64",
   "required_modules": [
     "cryptography",
@@ -18,6 +18,6 @@
   ],
   "published": "2026-12-08",
   "changelog": [
-    "test3"
+    "test4"
   ]
 }
