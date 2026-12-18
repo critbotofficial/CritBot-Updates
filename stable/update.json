@@ -3,21 +3,25 @@
   "application": "CritBot X Prime",
   "edition": "premium",
   "channel": "stable",
-  "version": "3.3.1",
+  "version": "3.3.4",
   "mandatory": true,
   "filename": "CritBotXPrime.exe",
-  "size": 38235974,
-  "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/v3.3.1/CritBotXPrime.exe",
-  "sha256": "814c9b7bf913d2b8bb94873d169c54c6b48f114f2d131611a1811ec68902340b",
+  "size": 38252988,
+  "download_url": "https://github.com/critbotofficial/CritBot-Updates/releases/download/v3.3.4/CritBotXPrime.exe",
+  "sha256": "26f6041d328f9d1dfa0289775939cc386832157a85d3e36823bd433ed5584a8e",
   "runtime_compatibility": "cp313-win_amd64",
   "required_modules": [
+    "PIL",
     "cryptography",
     "customtkinter",
     "pyautogui",
     "requests"
   ],
-  "published": "2026-12-12",
+  "published": "2026-12-19",
   "changelog": [
-    "Added a tracking system that automatically counts and saves the total number of monsters defeated and the bot's cumulative usage time."
+    "New Website & Customer Dashboard",
+    "Online Store & Subscriptions",
+    "Discord Catch Notifications",
+    "Improved Account & License System"
   ]
 }
